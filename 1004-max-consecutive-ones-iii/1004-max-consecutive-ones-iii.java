@@ -12,7 +12,7 @@ class Solution {
             {
                 zeros++;
             }
-            while(zeros>k)
+            if(zeros>k)
             {
                 int c = nums[left];
                 if(c==0)
