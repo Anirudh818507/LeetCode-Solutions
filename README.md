@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/0054-spiral-matrix) |
 | [0119-pascals-triangle-ii](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/0119-pascals-triangle-ii) |
+| [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 ## Matrix
 |  |
 | ------- |
@@ -23,4 +24,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0119-pascals-triangle-ii](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/0119-pascals-triangle-ii) |
+## Sorting
+|  |
+| ------- |
+| [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 <!---LeetCode Topics End-->
