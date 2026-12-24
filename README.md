@@ -4,12 +4,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [1518-water-bottles](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/1518-water-bottles) |
 | [1688-count-of-matches-in-tournament](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/1688-count-of-matches-in-tournament) |
 ## Simulation
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/0059-spiral-matrix-ii) |
+| [1518-water-bottles](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/1518-water-bottles) |
 | [1688-count-of-matches-in-tournament](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/1688-count-of-matches-in-tournament) |
 ## Array
 |  |
