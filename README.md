@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/0059-spiral-matrix-ii) |
 | [1518-water-bottles](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/1518-water-bottles) |
 | [1688-count-of-matches-in-tournament](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/1688-count-of-matches-in-tournament) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3842-toggle-light-bulbs](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Array
 |  |
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/0119-pascals-triangle-ii) |
 | [0485-max-consecutive-ones](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/0485-max-consecutive-ones) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3842-toggle-light-bulbs](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
 |  |
@@ -46,4 +48,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
+## Two Pointers
+|  |
+| ------- |
+| [2149-rearrange-array-elements-by-sign](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 <!---LeetCode Topics End-->
