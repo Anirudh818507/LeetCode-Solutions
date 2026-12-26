@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/0048-rotate-image) |
 | [0319-bulb-switcher](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 | [1518-water-bottles](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/1518-water-bottles) |
 | [1688-count-of-matches-in-tournament](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/1688-count-of-matches-in-tournament) |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/0059-spiral-matrix-ii) |
 | [0119-pascals-triangle-ii](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/0119-pascals-triangle-ii) |
@@ -29,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/0059-spiral-matrix-ii) |
 ## Dynamic Programming
