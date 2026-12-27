@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 | [1518-water-bottles](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/1518-water-bottles) |
 | [1688-count-of-matches-in-tournament](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/1688-count-of-matches-in-tournament) |
+| [3894-traffic-signal-color](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1688-count-of-matches-in-tournament](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/1688-count-of-matches-in-tournament) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3842-toggle-light-bulbs](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -55,4 +57,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
+## String
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
