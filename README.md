@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0387-first-unique-character-in-a-string](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [3894-traffic-signal-color](https://github.com/Anirudh818507/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Queue
 |  |
